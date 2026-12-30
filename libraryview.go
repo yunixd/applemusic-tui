@@ -17,7 +17,7 @@ import (
 	"golang.org/x/text/language"
 	"golang.org/x/text/unicode/norm"
 
-	"github.com/YU08142010/applemusic-tui/engine"
+	"github.com/yunixd/applemusic-tui/engine"
 )
 
 // The sections, in menu order.

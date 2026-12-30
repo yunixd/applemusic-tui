@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/YU08142010/applemusic-tui/lyrics"
+	"github.com/yunixd/applemusic-tui/lyrics"
 )
 
 func TestLyricsComeFromAppleFirstThenLrclib(t *testing.T) {

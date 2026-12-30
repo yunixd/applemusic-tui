@@ -4,7 +4,7 @@ import (
 	"encoding/xml"
 	"strings"
 
-	"github.com/YU08142010/applemusic-tui/textsafe"
+	"github.com/yunixd/applemusic-tui/textsafe"
 )
 
 // Translate puts under each line its translation into lang, a tag like "ja" or

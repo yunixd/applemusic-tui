@@ -23,7 +23,7 @@ import (
 const (
 	// ModelURL is an asset of an amtui release of its own, so that new versions
 	// of amtui do not have to publish the model again.
-	ModelURL = "https://github.com/YU08142010/applemusic-tui/releases/download/models-umxhq-1/umxhq-vocals.onnx"
+	ModelURL = "https://github.com/yunixd/applemusic-tui/releases/download/models-umxhq-1/umxhq-vocals.onnx"
 	ortURL   = "https://registry.npmjs.org/onnxruntime-web/-/onnxruntime-web-1.31.1.tgz"
 
 	modelName = "umxhq-vocals.onnx"

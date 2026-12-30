@@ -7,7 +7,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/YU08142010/applemusic-tui/engine"
+	"github.com/yunixd/applemusic-tui/engine"
 )
 
 // goneFor is how long, in seconds, a deleted song or album is left out: it can

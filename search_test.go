@@ -8,7 +8,7 @@ import (
 	tea "github.com/charmbracelet/bubbletea"
 	"github.com/charmbracelet/lipgloss"
 
-	"github.com/YU08142010/applemusic-tui/engine"
+	"github.com/yunixd/applemusic-tui/engine"
 )
 
 func searching(w, h, results int) model {

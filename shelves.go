@@ -17,7 +17,7 @@ import (
 	"github.com/charmbracelet/x/ansi"
 	colorful "github.com/lucasb-eyer/go-colorful"
 
-	"github.com/YU08142010/applemusic-tui/engine"
+	"github.com/yunixd/applemusic-tui/engine"
 )
 
 func init() {

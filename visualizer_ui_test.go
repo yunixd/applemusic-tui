@@ -12,8 +12,8 @@ import (
 
 	tea "github.com/charmbracelet/bubbletea"
 
-	"github.com/YU08142010/applemusic-tui/engine"
-	"github.com/YU08142010/applemusic-tui/visualizer"
+	"github.com/yunixd/applemusic-tui/engine"
+	"github.com/yunixd/applemusic-tui/visualizer"
 )
 
 func TestVisualizerTitleReflectsCaptureState(t *testing.T) {

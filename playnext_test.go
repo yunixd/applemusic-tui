@@ -5,8 +5,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/YU08142010/applemusic-tui/engine"
 	"github.com/charmbracelet/x/ansi"
+	"github.com/yunixd/applemusic-tui/engine"
 )
 
 func albumItems() []engine.LibraryItem {

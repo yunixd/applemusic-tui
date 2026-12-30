@@ -3,7 +3,7 @@ package main
 import (
 	"testing"
 
-	"github.com/YU08142010/applemusic-tui/engine"
+	"github.com/yunixd/applemusic-tui/engine"
 )
 
 func liveSearch(t *testing.T) model {

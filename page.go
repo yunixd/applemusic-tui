@@ -7,7 +7,7 @@ package main
 import (
 	tea "github.com/charmbracelet/bubbletea"
 
-	"github.com/YU08142010/applemusic-tui/engine"
+	"github.com/yunixd/applemusic-tui/engine"
 )
 
 type pageMsg libraryTracksMsg

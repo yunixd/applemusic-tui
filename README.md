@@ -162,7 +162,7 @@ browser. A program running as you still can read what you can.
 ### From source
 
 ```sh
-git clone https://github.com/YU08142010/applemusic-tui
+git clone https://github.com/yunixd/applemusic-tui
 cd applemusic-tui
 ./install.sh
 ```

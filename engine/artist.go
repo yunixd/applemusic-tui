@@ -7,7 +7,7 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/YU08142010/applemusic-tui/textsafe"
+	"github.com/yunixd/applemusic-tui/textsafe"
 )
 
 // ArtistPage is what Apple Music says about an artist in its catalog.

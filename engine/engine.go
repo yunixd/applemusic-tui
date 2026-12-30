@@ -19,7 +19,7 @@ import (
 	cdpruntime "github.com/chromedp/cdproto/runtime"
 	"github.com/chromedp/chromedp"
 
-	"github.com/YU08142010/applemusic-tui/textsafe"
+	"github.com/yunixd/applemusic-tui/textsafe"
 )
 
 type Track struct {

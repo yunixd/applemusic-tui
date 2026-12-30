@@ -11,9 +11,9 @@ import (
 	tea "github.com/charmbracelet/bubbletea"
 	"github.com/charmbracelet/x/ansi"
 
-	"github.com/YU08142010/applemusic-tui/engine"
-	"github.com/YU08142010/applemusic-tui/lyrics"
-	"github.com/YU08142010/applemusic-tui/sysvolume"
+	"github.com/yunixd/applemusic-tui/engine"
+	"github.com/yunixd/applemusic-tui/lyrics"
+	"github.com/yunixd/applemusic-tui/sysvolume"
 )
 
 // A cover is kilobytes: it is not sent again while nothing under it changed.

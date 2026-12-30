@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/YU08142010/applemusic-tui/engine"
+	"github.com/yunixd/applemusic-tui/engine"
 )
 
 // Whatever was open when the session was lost, what is typed on the sign-in

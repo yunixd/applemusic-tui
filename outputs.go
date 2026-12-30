@@ -9,7 +9,7 @@ import (
 	"github.com/charmbracelet/lipgloss"
 	"github.com/charmbracelet/x/ansi"
 
-	"github.com/YU08142010/applemusic-tui/sysvolume"
+	"github.com/yunixd/applemusic-tui/sysvolume"
 )
 
 type outputControl interface {

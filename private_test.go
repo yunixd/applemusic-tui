@@ -4,7 +4,7 @@ import (
 	"syscall"
 	"testing"
 
-	"github.com/YU08142010/applemusic-tui/engine"
+	"github.com/yunixd/applemusic-tui/engine"
 )
 
 // A core dump would write whatever is in memory, a password included, to disk.

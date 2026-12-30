@@ -5,8 +5,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/YU08142010/applemusic-tui/engine"
 	tea "github.com/charmbracelet/bubbletea"
+	"github.com/yunixd/applemusic-tui/engine"
 )
 
 func longQueue(pos int) engine.State {

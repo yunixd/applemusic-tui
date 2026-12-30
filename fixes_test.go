@@ -5,9 +5,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/YU08142010/applemusic-tui/engine"
-	"github.com/YU08142010/applemusic-tui/lastfm"
 	tea "github.com/charmbracelet/bubbletea"
+	"github.com/yunixd/applemusic-tui/engine"
+	"github.com/yunixd/applemusic-tui/lastfm"
 )
 
 func TestASlashCanBeSearchedFor(t *testing.T) {

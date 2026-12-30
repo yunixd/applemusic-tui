@@ -7,7 +7,7 @@ import (
 	tea "github.com/charmbracelet/bubbletea"
 	"github.com/charmbracelet/lipgloss"
 
-	"github.com/YU08142010/applemusic-tui/engine"
+	"github.com/yunixd/applemusic-tui/engine"
 )
 
 var kindNames = map[string]string{"artist": "Artist", "song": "Song", "album": "Album", "playlist": "Playlist", "video": "Video"}

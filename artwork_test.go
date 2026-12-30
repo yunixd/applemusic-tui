@@ -8,7 +8,7 @@ import (
 
 	"github.com/charmbracelet/lipgloss"
 
-	"github.com/YU08142010/applemusic-tui/lyrics"
+	"github.com/yunixd/applemusic-tui/lyrics"
 )
 
 func solidImage(w, h int, c color.Color) image.Image {

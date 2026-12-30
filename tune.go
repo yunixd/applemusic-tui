@@ -6,8 +6,8 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/YU08142010/applemusic-tui/engine"
 	"github.com/charmbracelet/x/ansi"
+	"github.com/yunixd/applemusic-tui/engine"
 )
 
 // The KEY & TEMPO panel: the tempo in large figures, four beats lit in turn and

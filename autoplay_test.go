@@ -4,7 +4,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/YU08142010/applemusic-tui/engine"
+	"github.com/yunixd/applemusic-tui/engine"
 )
 
 // Both the first connect and a reconnect have to carry the configured value.

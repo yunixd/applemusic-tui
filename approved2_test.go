@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/YU08142010/applemusic-tui/engine"
+	"github.com/yunixd/applemusic-tui/engine"
 )
 
 func labels(m model) []string {

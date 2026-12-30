@@ -1,4 +1,4 @@
-module github.com/YU08142010/applemusic-tui
+module github.com/yunixd/applemusic-tui
 
 go 1.26
 

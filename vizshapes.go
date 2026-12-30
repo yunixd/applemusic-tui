@@ -11,7 +11,7 @@ import (
 
 	"github.com/charmbracelet/lipgloss"
 
-	"github.com/YU08142010/applemusic-tui/visualizer"
+	"github.com/yunixd/applemusic-tui/visualizer"
 )
 
 const (

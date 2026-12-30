@@ -4,8 +4,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/YU08142010/applemusic-tui/engine"
-	"github.com/YU08142010/applemusic-tui/lastfm"
+	"github.com/yunixd/applemusic-tui/engine"
+	"github.com/yunixd/applemusic-tui/lastfm"
 )
 
 const frame = time.Second / 30

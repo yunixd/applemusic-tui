@@ -9,7 +9,7 @@ import (
 	tea "github.com/charmbracelet/bubbletea"
 	"github.com/charmbracelet/x/ansi"
 
-	"github.com/YU08142010/applemusic-tui/lyrics"
+	"github.com/yunixd/applemusic-tui/lyrics"
 )
 
 // translatedModel is a playing model that asks for Japanese under the lines.

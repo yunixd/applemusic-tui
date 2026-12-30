@@ -10,8 +10,8 @@ import (
 	"github.com/charmbracelet/x/ansi"
 	"github.com/muesli/termenv"
 
-	"github.com/YU08142010/applemusic-tui/lyrics"
-	"github.com/YU08142010/applemusic-tui/sysvolume"
+	"github.com/yunixd/applemusic-tui/lyrics"
+	"github.com/yunixd/applemusic-tui/sysvolume"
 )
 
 func trueColor(t *testing.T) {

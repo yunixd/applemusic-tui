@@ -19,12 +19,12 @@ import (
 	"github.com/charmbracelet/x/ansi"
 	colorful "github.com/lucasb-eyer/go-colorful"
 
-	"github.com/YU08142010/applemusic-tui/engine"
-	"github.com/YU08142010/applemusic-tui/lastfm"
-	"github.com/YU08142010/applemusic-tui/lyrics"
-	"github.com/YU08142010/applemusic-tui/mpris"
-	"github.com/YU08142010/applemusic-tui/sysvolume"
-	"github.com/YU08142010/applemusic-tui/visualizer"
+	"github.com/yunixd/applemusic-tui/engine"
+	"github.com/yunixd/applemusic-tui/lastfm"
+	"github.com/yunixd/applemusic-tui/lyrics"
+	"github.com/yunixd/applemusic-tui/mpris"
+	"github.com/yunixd/applemusic-tui/sysvolume"
+	"github.com/yunixd/applemusic-tui/visualizer"
 )
 
 const (

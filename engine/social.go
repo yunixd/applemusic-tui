@@ -13,7 +13,7 @@ import (
 
 	"github.com/chromedp/chromedp"
 
-	"github.com/YU08142010/applemusic-tui/textsafe"
+	"github.com/yunixd/applemusic-tui/textsafe"
 )
 
 // apiJS wraps a script that talks to Apple's API. ask reads and send writes;

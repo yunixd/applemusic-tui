@@ -6,7 +6,7 @@ import (
 	"html"
 	"strings"
 
-	"github.com/YU08142010/applemusic-tui/textsafe"
+	"github.com/yunixd/applemusic-tui/textsafe"
 )
 
 // Credit is one person or group and what they did on a song.

@@ -8,7 +8,7 @@ import (
 	"time"
 	"unicode"
 
-	"github.com/YU08142010/applemusic-tui/textsafe"
+	"github.com/yunixd/applemusic-tui/textsafe"
 )
 
 // oneRow drops the breaks and tabs that would split a line across rows.

@@ -12,7 +12,7 @@ import (
 
 	"github.com/jfreymuth/pulse/proto"
 
-	"github.com/YU08142010/applemusic-tui/textsafe"
+	"github.com/yunixd/applemusic-tui/textsafe"
 )
 
 // Output is a place sound can go.
